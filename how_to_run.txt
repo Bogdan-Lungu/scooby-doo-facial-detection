@@ -1,0 +1,61 @@
+1. Libraries required to run the project including the full version of each library
+
+numpy==2.2.6
+opencv-python==4.12.0.88
+matplotlib==3.10.8
+torch==2.9.1+cu130
+torchvision==0.24.1+cu130
+tqdm==4.67.1
+ultralytics==8.4.5
+PyYAML==6.0.3
+scikit-learn==1.8.0
+scipy==1.17.0
+os
+
+2. How to run each task and where to look for the output file.
+
+IMPORTANT:  To run the code, use the provided zip file named '461_Lungu_Bogdan-Cosmin.zip'. 
+            Inside, you will find a folder named 'Task1+2+Bonus'. For the solution to function correctly, 
+            this folder must be placed directly into the 'CAVA-2025-TEMA2' directory we were given for the project.
+            To check the results, run the 'evalueaza_solutie.py' file and simply change the following line:
+            solution_path_root = "../fisiere_solutie/331_Alexe_Bogdan/"
+            with this line:
+            solution_path_root = "../../Task1+2+Bonus/461_Lungu_Bogdan-Cosmin/"
+            or for the bonus:
+            solution_path_root = "../../Task1+2+Bonus/461_Lungu_Bogdan-Cosmin/bonus/"
+
+
+NOTES:  - The code includes solutions for Task 1 (Detection), Task 2 (Recognition), and the Bonus task (YOLO).
+        - The main task takes some time to train the models (aproximative 4-5 hours)
+        - On my machine i9-13900HX RTX 4090 (~10000 cuda-cores) 32GB RAM.
+        - The code was developed on a Windows 11 machine!
+
+The solution is divided into two parts: the main task (Sliding Window + CNN) and the bonus task (YOLO).
+
+Task 1/2:
+
+Script:     task_1+2/RunProject.py
+Function:   main()
+Parameters: None (all parameters are defined in task_1+2/Parameters.py)
+
+How to run:
+    1. Navigate to the 'task_1+2' folder.
+    2. Run the script: python RunProject.py
+
+The input folder is listed as:     'antrenare' and 'validare/validare' 
+The output folder is listed as:    '461_Lungu_Bogdan-Cosmin' (next to the 'task_1+2' folder)
+                                   Inside this folder, you will find 'task1' and 'task2' subfolders.
+
+Bonus YOLO:
+
+Script:     bonus/bonus_solution_yolo.py
+Function:   main()
+Parameters: None (configuration is in the Config class inside the script)
+
+How to run:
+    1. Navigate to the 'bonus' folder.
+    2. Run the script: python bonus_solution_yolo.py
+
+The input folder is listed as:     'antrenare' and 'validare/validare' 
+The output folder is listed as:    '461_Lungu_Bogdan-Cosmin/bonus' (next to the 'task_1+2' folder)
+                                   Inside this folder, you will find 'task1' and 'task2' subfolders.

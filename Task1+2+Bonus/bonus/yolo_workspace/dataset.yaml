@@ -1,0 +1,9 @@
+names:
+  0: fred
+  1: daphne
+  2: shaggy
+  3: velma
+  4: unknown
+path: C:\Users\bogdan\Desktop\CAVA-FINAL TEMA 2\CAVA-2025-TEMA2\Task1+2+Bonus\bonus\yolo_workspace\dataset
+train: images/train
+val: images/val
